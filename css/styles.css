@@ -1,0 +1,7 @@
+.task-li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+    background-color: #d1e7dd5e;
+}
