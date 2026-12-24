@@ -6,6 +6,6 @@
     background-color: #d1e7dd5e;
 }
 
-.completed-task > div > span {
+.completed-task {
     text-decoration: line-through;
 }
